@@ -10,4 +10,4 @@ image: /assets/images/torque-wrench/cad_isometric.png
 
 
 
-[Download the full report (PDF)]({{ site.baseurl }}/assets/MAE-3270-Torque-Wrench-Design-Project.pdf)
+[Download the full report (PDF)]({{ site.baseurl }}/MAE 3270 Torque Wrench Design Project.pdf
