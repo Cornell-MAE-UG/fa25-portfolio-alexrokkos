@@ -2,4 +2,4 @@
 
 
 
-[Download the full report (PDF)]({{ site.baseurl }}/assets/pdfs/MAE-3270-Torque-Wrench-Design-Project.pdf)
+[Download the full report (PDF)]({{ site.baseurl }}/assets/MAE-3270-Torque-Wrench-Design-Project.pdf)
