@@ -1,5 +1,5 @@
 ---
-title: MAE 3260 Final Group Work: Exploring a System of Interest
+title: "MAE 3260 Final Group Work: Exploring a System of Interest"
 date: 2026-12-01
 ---
 
